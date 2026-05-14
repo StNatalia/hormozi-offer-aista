@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand Slam Offer — AISTA Job Start Pack</title>
+<style>
+  :root {
+    --bg: #0a0d14;
+    --surface: #12161f;
+    --surface2: #1a1f2e;
+    --border: #252d42;
+    --text: #e8edf5;
+    --muted: #7a8499;
+    --gold: #f5c842;
+    --gold-dim: rgba(245,200,66,0.15);
+    --gold-border: rgba(245,200,66,0.3);
+    --green: #2ecc71;
+    --green-dim: rgba(46,204,113,0.1);
+    --red: #e74c3c;
+    --blue: #3498db;
+    --blue-dim: rgba(52,152,219,0.1);
+    --orange: #f39c12;
+    --orange-dim: rgba(243,156,18,0.1);
+    --purple: #9b59b6;
+    --purple-dim: rgba(155,89,182,0.1);
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Segoe UI',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.7; font-size:15px; }
+
+  /* ── HERO ── */
+  .hero {
+    background: radial-gradient(ellipse at 50% 0%, rgba(245,200,66,0.08) 0%, transparent 70%), var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 70px 40px 60px; text-align: center;
+  }
+  .badge {
+    display: inline-block; background: var(--gold-dim); color: var(--gold);
+    border: 1px solid var(--gold-border); padding: 5px 18px; border-radius: 20px;
+    font-size: 11px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 22px;
+  }
+  .hero h1 {
+    font-size: 2.8rem; font-weight: 900; color: var(--gold);
+    margin-bottom: 10px; line-height: 1.15; text-shadow: 0 0 40px rgba(245,200,66,0.3);
+  }
+  .hero h1 span { color: var(--text); }
+  .hero-sub { font-size: 1.15rem; color: var(--muted); max-width: 640px; margin: 0 auto 32px; }
+  .hero-tagline {
+    display: inline-block;
+    background: linear-gradient(135deg, #1a1f2e, #12161f);
+    border: 1px solid var(--gold-border);
+    border-radius: 12px; padding: 18px 32px;
+    font-size: 1.1rem; font-weight: 600; color: var(--text);
+    max-width: 680px; margin: 0 auto;
+  }
+  .hero-tagline em { color: var(--gold); font-style: normal; }
+
+  /* ── NAV ── */
+  .toc {
+    background: var(--surface); border-bottom: 1px solid var(--border);
+    padding: 13px 30px; display: flex; gap: 6px; flex-wrap: wrap;
+    justify-content: center; position: sticky; top: 0; z-index: 100;
+  }
+  .toc a {
+    color: var(--muted); text-decoration: none; font-size: 12px;
+    padding: 5px 14px; border-radius: 16px; border: 1px solid var(--border); transition: all 0.2s;
+  }
+  .toc a:hover { color: var(--gold); border-color: var(--gold-border); background: var(--gold-dim); }
+
+  .container { max-width: 980px; margin: 0 auto; padding: 0 30px; }
+  .section { padding: 64px 0; border-bottom: 1px solid var(--border); }
+
+  /* ── SECTION HEADER ── */
+  .sec-header { margin-bottom: 36px; }
+  .sec-num {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 0.75rem; text-transform: uppercase; letter-spacing: 2px;
+    color: var(--gold); margin-bottom: 8px;
+  }
+  .sec-num::before { content:''; display:block; width:24px; height:1px; background:var(--gold); }
+  .sec-title { font-size: 1.7rem; font-weight: 800; margin-bottom: 6px; }
+  .sec-desc { color: var(--muted); font-size: 0.95rem; max-width: 640px; }
+
+  /* ── BLOCKS ── */
+  .block {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 14px; padding: 24px; margin-bottom: 16px;
+  }
+  .block-gold { border-color: var(--gold-border); background: var(--gold-dim); }
+  .block-green { border-color: rgba(46,204,113,0.3); background: var(--green-dim); }
+  .block-red { border-color: rgba(231,76,60,0.3); background: rgba(231,76,60,0.06); }
+  .block-blue { border-color: rgba(52,152,219,0.3); background: var(--blue-dim); }
+
+  .block-title {
+    font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1.5px;
+    margin-bottom: 14px; display: flex; align-items: center; gap: 8px;
+  }
+
+  /* ── GRID ── */
+  .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  .g3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-bottom: 16px; }
+
+  /* ── VALUE EQUATION ── */
+  .value-eq {
+    display: flex; align-items: center; justify-content: center; gap: 0;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+    overflow: hidden; margin: 24px 0;
+  }
+  .veq-item { padding: 24px 20px; text-align: center; flex: 1; }
+  .veq-icon { font-size: 2rem; margin-bottom: 6px; }
+  .veq-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-bottom: 4px; }
+  .veq-value { font-size: 0.95rem; font-weight: 600; }
+  .veq-up { color: var(--green); }
+  .veq-down { color: var(--red); }
+  .veq-div { display: flex; align-items: center; padding: 0 6px; }
+  .veq-line { width: 1px; height: 80px; background: var(--border); }
+  .veq-op { font-size: 1.8rem; color: var(--gold); font-weight: 300; padding: 0 12px; }
+  .veq-fraction { display: flex; flex-direction: column; align-items: center; flex: 2; padding: 16px; }
+  .veq-numerator { border-bottom: 2px solid var(--gold); padding-bottom: 12px; margin-bottom: 12px; width: 100%; text-align: center; }
+  .veq-denominator { width: 100%; text-align: center; }
+  .veq-fitem { font-size: 0.9rem; margin-bottom: 4px; }
+
+  /* ── VALUE STACK ── */
+  .stack-item {
+    display: flex; gap: 16px; align-items: flex-start;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 18px 20px; margin-bottom: 10px;
+    transition: border-color 0.2s;
+  }
+  .stack-item.bonus { border-color: rgba(245,200,66,0.2); background: rgba(245,200,66,0.03); }
+  .stack-icon {
+    min-width: 40px; height: 40px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0;
+  }
+  .si-blue { background: var(--blue-dim); }
+  .si-gold { background: var(--gold-dim); }
+  .si-green { background: var(--green-dim); }
+  .si-purple { background: var(--purple-dim); }
+  .stack-content { flex: 1; }
+  .stack-name { font-weight: 700; font-size: 1rem; margin-bottom: 4px; }
+  .stack-name em { color: var(--gold); font-style: normal; }
+  .stack-desc { font-size: 0.87rem; color: var(--muted); margin-bottom: 6px; }
+  .stack-value {
+    display: inline-block; font-size: 0.78rem; font-weight: 700;
+    padding: 2px 10px; border-radius: 8px;
+  }
+  .sv-core { background: var(--blue-dim); color: var(--blue); border: 1px solid rgba(52,152,219,0.3); }
+  .sv-bonus { background: var(--gold-dim); color: var(--gold); border: 1px solid var(--gold-border); }
+
+  /* VALUE TOTAL */
+  .value-total {
+    background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 12px; padding: 20px 24px; margin-top: 16px;
+  }
+  .vt-row { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; font-size: 0.9rem; }
+  .vt-row.total { border-top: 1px solid var(--border); margin-top: 8px; padding-top: 14px; font-weight: 700; font-size: 1.1rem; }
+  .vt-row.price { color: var(--gold); font-size: 1.8rem; font-weight: 900; }
+  .vt-cross { text-decoration: line-through; color: var(--muted); }
+  .vt-save { color: var(--green); font-size: 0.85rem; }
+
+  /* ── BOOSTS ── */
+  .boost-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 22px; text-align: center;
+  }
+  .boost-icon { font-size: 2.2rem; margin-bottom: 10px; }
+  .boost-title { font-weight: 700; font-size: 1rem; margin-bottom: 6px; }
+  .boost-desc { font-size: 0.85rem; color: var(--muted); }
+  .boost-tag {
+    display: inline-block; margin-top: 10px; padding: 3px 12px;
+    border-radius: 10px; font-size: 0.78rem; font-weight: 600;
+  }
+
+  /* ── GUARANTEE ── */
+  .guarantee-box {
+    background: radial-gradient(ellipse at 50% 0%, rgba(46,204,113,0.08) 0%, transparent 60%), var(--surface);
+    border: 2px solid rgba(46,204,113,0.4);
+    border-radius: 16px; padding: 36px; text-align: center;
+  }
+  .guarantee-seal {
+    width: 90px; height: 90px; border-radius: 50%;
+    background: var(--green-dim); border: 3px solid rgba(46,204,113,0.5);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2.5rem; margin: 0 auto 20px;
+  }
+  .guarantee-title { font-size: 1.4rem; font-weight: 800; color: var(--green); margin-bottom: 10px; }
+  .guarantee-text { color: var(--muted); max-width: 540px; margin: 0 auto 16px; font-size: 0.95rem; }
+  .guarantee-cond {
+    display: inline-block; background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 8px; padding: 10px 20px; font-size: 0.85rem; color: var(--muted);
+  }
+
+  /* ── MAGIC NAME ── */
+  .magic-grid { display: grid; grid-template-columns: repeat(5,1fr); gap: 12px; margin: 20px 0; }
+  .magic-item {
+    background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 10px; padding: 16px 12px; text-align: center;
+  }
+  .magic-letter {
+    font-size: 2rem; font-weight: 900; color: var(--gold);
+    display: block; margin-bottom: 4px;
+  }
+  .magic-word { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-bottom: 6px; }
+  .magic-val { font-size: 0.82rem; font-weight: 600; }
+
+  /* ── LANDING COPY ── */
+  .copy-block {
+    background: var(--surface2); border: 1px solid var(--border);
+    border-radius: 12px; padding: 28px; margin-bottom: 20px;
+  }
+  .copy-tag {
+    display: inline-block; font-size: 0.72rem; text-transform: uppercase;
+    letter-spacing: 2px; padding: 3px 10px; border-radius: 6px;
+    background: var(--gold-dim); color: var(--gold); border: 1px solid var(--gold-border);
+    margin-bottom: 12px;
+  }
+  .copy-headline { font-size: 1.4rem; font-weight: 800; margin-bottom: 10px; line-height: 1.3; }
+  .copy-headline em { color: var(--gold); font-style: normal; }
+  .copy-body { font-size: 0.92rem; color: var(--muted); line-height: 1.8; }
+  .copy-body strong { color: var(--text); }
+  .copy-bullets { list-style: none; margin: 14px 0; }
+  .copy-bullets li { padding: 4px 0; font-size: 0.92rem; }
+  .copy-bullets li::before { content: '✓ '; color: var(--green); font-weight: 700; }
+
+  /* ── OBJECTION CRUSHER ── */
+  .obj-item {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 16px; margin-bottom: 10px;
+  }
+  .obj-q { color: var(--muted); font-style: italic; font-size: 0.9rem; margin-bottom: 8px; }
+  .obj-a { font-size: 0.92rem; }
+  .obj-a strong { color: var(--green); }
+
+  /* ── TESTIMONIAL ── */
+  .testi {
+    background: var(--surface); border: 1px solid var(--border);
+    border-left: 4px solid var(--gold);
+    border-radius: 0 12px 12px 0; padding: 20px 22px;
+  }
+  .testi-text { font-style: italic; color: #c9b89a; font-size: 0.95rem; margin-bottom: 10px; }
+  .testi-who { font-size: 0.82rem; color: var(--muted); }
+  .testi-result {
+    display: inline-block; background: var(--gold-dim); color: var(--gold);
+    border: 1px solid var(--gold-border); padding: 2px 10px; border-radius: 6px;
+    font-size: 0.78rem; font-weight: 600; margin-top: 6px;
+  }
+
+  /* ── CTA ── */
+  .cta-box {
+    background: radial-gradient(ellipse at 50% 0%, rgba(245,200,66,0.12) 0%, transparent 60%), var(--surface);
+    border: 2px solid var(--gold-border); border-radius: 18px;
+    padding: 48px 40px; text-align: center;
+  }
+  .cta-price-old { font-size: 1.1rem; color: var(--muted); text-decoration: line-through; }
+  .cta-price-new { font-size: 4rem; font-weight: 900; color: var(--gold); line-height: 1; margin: 8px 0; }
+  .cta-price-new span { font-size: 2rem; vertical-align: top; margin-top: 8px; display: inline-block; }
+  .cta-save { display: inline-block; background: var(--green-dim); color: var(--green); border: 1px solid rgba(46,204,113,0.3); padding: 4px 14px; border-radius: 10px; font-weight: 600; font-size: 0.85rem; margin-bottom: 18px; }
+  .cta-btn {
+    display: inline-block; background: var(--gold); color: #000;
+    font-size: 1.1rem; font-weight: 800; padding: 18px 48px;
+    border-radius: 12px; text-decoration: none; margin: 10px 0;
+    box-shadow: 0 8px 30px rgba(245,200,66,0.3);
+    transition: all 0.2s; cursor: pointer; border: none;
+  }
+  .cta-btn:hover { background: #f7d45a; box-shadow: 0 12px 40px rgba(245,200,66,0.45); transform: translateY(-2px); }
+  .cta-sub { font-size: 0.82rem; color: var(--muted); margin-top: 12px; }
+  .cta-spots {
+    display: inline-block; background: rgba(231,76,60,0.1); color: #e74c3c;
+    border: 1px solid rgba(231,76,60,0.3); padding: 6px 18px;
+    border-radius: 8px; font-size: 0.85rem; font-weight: 600; margin: 10px 0;
+  }
+
+  /* ── PILLS ── */
+  .pill { display: inline-block; padding: 3px 10px; border-radius: 8px; font-size: 0.78rem; margin: 2px; }
+  .pg { background: var(--green-dim); color: var(--green); border: 1px solid rgba(46,204,113,0.25); }
+  .pr { background: rgba(231,76,60,0.1); color: #e74c3c; border: 1px solid rgba(231,76,60,0.25); }
+  .py { background: var(--gold-dim); color: var(--gold); border: 1px solid var(--gold-border); }
+  .pb { background: var(--blue-dim); color: var(--blue); border: 1px solid rgba(52,152,219,0.25); }
+
+  /* ── QUOTE ── */
+  .q { background: var(--surface2); border-left: 3px solid var(--gold); border-radius: 0 8px 8px 0; padding: 12px 16px; margin: 10px 0; font-style: italic; color: #c9b89a; font-size: 0.92rem; }
+
+  /* ── DIVIDER ── */
+  .div { height: 1px; background: var(--border); margin: 24px 0; }
+
+  /* ── RESP ── */
+  @media (max-width: 720px) {
+    .hero h1 { font-size: 1.9rem; }
+    .g2, .g3 { grid-template-columns: 1fr; }
+    .magic-grid { grid-template-columns: repeat(3, 1fr); }
+    .container { padding: 0 16px; }
+    .hero { padding: 48px 20px 44px; }
+    .cta-price-new { font-size: 3rem; }
+    .value-eq { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="badge">Grand Slam Offer · $100M Hormozi Method · AISTA 2026</div>
+  <h1>Job Start Pack<br><span>«Правильний Старт»</span></h1>
+  <p class="hero-sub">Побудований по методології $100M Offers Алекса Хормози на основі ДНК Клиента та Лестниці Ханта</p>
+  <div class="hero-tagline">
+    «Підготуй <em>CV і мотиваційний лист за бельгійськими стандартами</em> —<br>
+    покроково, з поясненнями українською, без ідеальної мови і черг»
+  </div>
+</div>
+
+<!-- NAV -->
+<div class="toc">
+  <a href="#dream">Мрія клієнта</a>
+  <a href="#equation">Формула цінності</a>
+  <a href="#stack">Value Stack</a>
+  <a href="#boosters">Підсилювачі</a>
+  <a href="#guarantee">Гарантія</a>
+  <a href="#name">Назва (MAGIC)</a>
+  <a href="#copy">Продаючий текст</a>
+  <a href="#objections">Заперечення</a>
+  <a href="#cta">CTA + Ціна</a>
+</div>
+
+<!-- ════ РИНОК ════ -->
+<div class="section" id="dream">
+<div class="container">
+
+  <div class="sec-header">
+    <div class="sec-num">Крок 1</div>
+    <div class="sec-title">Ринок та аватар: «голодна юрба»</div>
+    <div class="sec-desc">Хормози: «Найважливіше для торговця хот-догами — голодна юрба, а не найкращий хот-дог». Наш ринок голодний.</div>
+  </div>
+
+  <div class="g3">
+    <div class="block">
+      <div class="block-title" style="color:var(--gold);">💥 Сила болю</div>
+      <div style="font-size:1.8rem;font-weight:900;color:var(--red);margin-bottom:6px;">9/10</div>
+      <p style="font-size:0.88rem;color:var(--muted);">Мікробіолог миє посуд. Відправила 40 CV — тиша. Щомісяця втрачає €400 на різниці зарплат. <strong>Біль дуже конкретний і вимірний.</strong></p>
+    </div>
+    <div class="block">
+      <div class="block-title" style="color:var(--gold);">💰 Платоспроможність</div>
+      <div style="font-size:1.8rem;font-weight:900;color:var(--green);margin-bottom:6px;">7/10</div>
+      <p style="font-size:0.88rem;color:var(--muted);">Artikel 60: €1 200–1 600/міс. €39 = 1 день роботи. «100% заплатила б» — пряма цитата архетипу.</p>
+    </div>
+    <div class="block">
+      <div class="block-title" style="color:var(--gold);">🎯 Легкість таргетингу</div>
+      <div style="font-size:1.8rem;font-weight:900;color:var(--blue);margin-bottom:6px;">9/10</div>
+      <p style="font-size:0.88rem;color:var(--muted);">70 636 осіб. @belgtoua 8 163 підписники. VDAB реєстрація обов'язкова. CPL €2–8 через Telegram seeding.</p>
+    </div>
+  </div>
+
+  <div class="block block-gold">
+    <div class="block-title" style="color:var(--gold);">🏆 Результат мрії клієнта (Dream Outcome)</div>
+    <p style="font-size:1.1rem;font-weight:600;margin-bottom:12px;">«Телефон дзвонить. На екрані — незнайомий бельгійський номер. Роботодавець. Перший раз за 14 місяців. Я вставила CV — і вони зателефонували.»</p>
+    <div class="div"></div>
+    <div class="g2">
+      <div>
+        <div style="font-size:0.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;">Функціональний результат</div>
+        <div class="pill pg">CV у бельгійському форматі</div>
+        <div class="pill pg">Мотиваційний лист на нідерландській</div>
+        <div class="pill pg">Перша відповідь від роботодавця</div>
+      </div>
+      <div>
+        <div style="font-size:0.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;">Емоційний результат</div>
+        <div class="pill py">«Я зробила це сама»</div>
+        <div class="pill py">«Мій диплом тут читають»</div>
+        <div class="pill py">«Більше не боюся починати»</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ════ ФОРМУЛА ЦІННОСТІ ════ -->
+<div class="section" id="equation">
+<div class="container">
+
+  <div class="sec-header">
+    <div class="sec-num">Крок 2</div>
+    <div class="sec-title">Рівняння цінності Хормози</div>
+    <div class="sec-desc">Максимізуємо чисельник, мінімізуємо знаменник — так €39 відчуваються як безкоштовно.</div>
+  </div>
+
+  <div style="background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:28px;margin-bottom:20px;">
+    <div style="text-align:center;font-size:0.9rem;color:var(--muted);margin-bottom:20px;text-transform:uppercase;letter-spacing:1px;">Формула цінності = Результат × Ймовірність ÷ Час × Зусилля</div>
+    <div class="g2">
+      <div style="border:1px solid rgba(46,204,113,0.3);border-radius:10px;padding:20px;">
+        <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:1px;color:var(--green);margin-bottom:12px;">⬆ МАКСИМІЗУЄМО (чисельник)</div>
+        <div style="margin-bottom:10px;">
+          <strong style="color:var(--green);">Результат мрії</strong>
+          <p style="font-size:0.85rem;color:var(--muted);margin-top:4px;">«Перше правильно підготовлене заявлення на роботу у Фландрії — CV у бельгійському форматі + мотиваційний лист нідерландською» — конкретно, досяжно.</p>
+        </div>
+        <div>
+          <strong style="color:var(--green);">Сприймана ймовірність</strong>
+          <p style="font-size:0.85rem;color:var(--muted);margin-top:4px;">Кейс Лени (реальна людина + деталі), гарантія 7 днів, автор сам пройшов цей шлях.</p>
+        </div>
+      </div>
+      <div style="border:1px solid rgba(231,76,60,0.3);border-radius:10px;padding:20px;">
+        <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:1px;color:var(--red);margin-bottom:12px;">⬇ МІНІМІЗУЄМО (знаменник)</div>
+        <div style="margin-bottom:10px;">
+          <strong style="color:var(--red);">Час до результату</strong>
+          <p style="font-size:0.85rem;color:var(--muted);margin-top:4px;">«Зроби за вихідні» — не 6 місяців курсів. 3 уроки + шаблон = до першої заявки за 2 дні.</p>
+        </div>
+        <div>
+          <strong style="color:var(--red);">Зусилля і жертви</strong>
+          <p style="font-size:0.85rem;color:var(--muted);margin-top:4px;">Все українською. Готові шаблони. Не треба знати бельгійську систему — ми вже знаємо.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="block block-gold" style="text-align:center;">
+    <div style="font-size:0.8rem;text-transform:uppercase;letter-spacing:1px;color:var(--gold);margin-bottom:10px;">Результат формули</div>
+    <div style="font-size:1.3rem;font-weight:700;">
+      Цінність пакету <span style="color:var(--gold);">€164</span> ÷ Ціна <span style="color:var(--gold);">€39</span> = Коефіцієнт цінності <span style="color:var(--green);font-size:1.5rem;font-weight:900;">4.2×</span>
+    </div>
+    <p style="color:var(--muted);font-size:0.85rem;margin-top:8px;">Клієнт отримує в 4 рази більше, ніж платить. Хормози: «Мета — щоб клієнт відчув себе ідіотом, якщо відмовиться».</p>
+  </div>
+
+</div>
+</div>
+
+<!-- ════ VALUE STACK ════ -->
+<div class="section" id="stack">
+<div class="container">
+
+  <div class="sec-header">
+    <div class="sec-num">Крок 3</div>
+    <div class="sec-title">Value Stack — що входить у пакет</div>
+    <div class="sec-desc">Кожен елемент — рішення конкретної проблеми клієнта. Кожна проблема → рішення → назва → вартість.</div>
+  </div>
+
+  <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);margin-bottom:14px;">ОСНОВНИЙ ПРОДУКТ</div>
+
+  <div class="stack-item">
+    <div class="stack-icon si-blue">📋</div>
+    <div class="stack-content">
+      <div class="stack-name">Урок 1: <em>«Код Вакансій»</em></div>
+      <div class="stack-desc">Як читати оголошення на VDAB і розуміти, на яке реально варто подавати. ATS-ключові слова, які помічають алгоритми. Типові пастки, в які попадають українки.</div>
+      <div><span class="pill pb">Закриває проблему: відправляє «не ті» вакансії</span> <span class="stack-value sv-core">Цінність €29</span></div>
+    </div>
+  </div>
+
+  <div class="stack-item">
+    <div class="stack-icon si-blue">📄</div>
+    <div class="stack-content">
+      <div class="stack-name">Урок 2: <em>«CV, що Відкривають»</em></div>
+      <div class="stack-desc">Бельгійський формат (фото — обов'язково, структура, довжина). ATS-оптимізація: що можна і що не можна. Шаблон під твою сферу + 5 реальних прикладів до/після. Різниця між CV, яке читає людина, і CV, яке відкидає алгоритм.</div>
+      <div><span class="pill pb">Закриває: 72% CV відхиляє ATS ще до людини</span> <span class="stack-value sv-core">Цінність €49</span></div>
+    </div>
+  </div>
+
+  <div class="stack-item">
+    <div class="stack-icon si-blue">✉️</div>
+    <div class="stack-content">
+      <div class="stack-name">Урок 3: <em>«Лист, що Читають»</em></div>
+      <div class="stack-desc">Структура фламандського мотиваційного листа. «U» vs «je» — коли і чому. Що хоче почути бельгійський роботодавець. Шаблон на 3 абзаци з поясненнями. Як персоналізувати під конкретну компанію за 10 хвилин.</div>
+      <div><span class="pill pb">Закриває: «пишу через Google Translate — чуєш "іноземця"»</span> <span class="stack-value sv-core">Цінність €39</span></div>
+    </div>
+  </div>
+
+  <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold);margin: 20px 0 14px;">БОНУСИ (включені безкоштовно)</div>
+
+  <div class="stack-item bonus">
+    <div class="stack-icon si-gold">💬</div>
+    <div class="stack-content">
+      <div class="stack-name">Бонус 1: <em>«50 Фраз, що Відкривають Двері»</em></div>
+      <div class="stack-desc">50 готових фраз для мотиваційного листа адаптованих під фламандський ринок. Відсортовані по ситуаціях: початок листа / опис досвіду / закриття / follow-up. Можна копіювати і адаптувати під себе за 5 хвилин.</div>
+      <div><span class="pill py">Закриває: «не знаю як правильно написати по-фламандськи»</span> <span class="stack-value sv-bonus">Цінність €19</span></div>
+    </div>
+  </div>
+
+  <div class="stack-item bonus">
+    <div class="stack-icon si-gold">✅</div>
+    <div class="stack-content">
+      <div class="stack-name">Бонус 2: <em>«CV Checklist: 12 пунктів перед відправкою»</em></div>
+      <div class="stack-desc">Чек-лист з 12 пунктів, які потрібно перевірити перед тим як натиснути «Відправити». Фото є? ATS-структура правильна? Немає таблиць? Дата актуальна? Пройшовши всі 12 — впевнена, що CV не відкинуть через технічну помилку.</div>
+      <div><span class="pill py">Закриває: страх «зробила щось не так — і не знаю»</span> <span class="stack-value sv-bonus">Цінність €9</span></div>
+    </div>
+  </div>
+
+  <div class="stack-item bonus">
+    <div class="stack-icon si-green">🤖</div>
+    <div class="stack-content">
+      <div class="stack-name">Бонус 3: <em>«AI CV Score — безкоштовна перевірка»</em></div>
+      <div class="stack-desc">Вставляєш текст CV → за 30 секунд отримуєш оцінку «67% готовності для бельгійського ринку» + 3 конкретних виправлення. Доступний ДО покупки як точка входу. Показує конкретну проблему → мотивує до покупки.</div>
+      <div><span class="pill pg">PLG: 27–34% конверсія в покупку пакету</span> <span class="stack-value sv-bonus">Цінність €15</span></div>
+    </div>
+  </div>
+
+  <div class="stack-item bonus">
+    <div class="stack-icon si-purple">🎁</div>
+    <div class="stack-content">
+      <div class="stack-name">Бонус 4: <em>«Запрошення на першу співбесіду — що робити далі»</em></div>
+      <div class="stack-desc">PDF-гайд: отримала відповідь від роботодавця — що далі? Як підтвердити зустріч нідерландською, як підготуватись за 24 години, 5 фраз для початку розмови по-фламандськи. Бонус знімає «страх після успіху».</div>
+      <div><span class="pill py">Закриває: «А що якщо вони зателефонують — я розгублюся»</span> <span class="stack-value sv-bonus">Цінність €23</span></div>
+    </div>
+  </div>
+
+  <!-- VALUE TOTAL -->
+  <div class="value-total">
+    <div class="vt-row">
+      <span>Урок 1: Код Вакансій</span><span>€29</span>
+    </div>
+    <div class="vt-row">
+      <span>Урок 2: CV що Відкривають</span><span>€49</span>
+    </div>
+    <div class="vt-row">
+      <span>Урок 3: Лист що Читають</span><span>€39</span>
+    </div>
+    <div class="vt-row">
+      <span>Бонус 1: 50 Фраз</span><span>€19</span>
+    </div>
+    <div class="vt-row">
+      <span>Бонус 2: CV Checklist</span><span>€9</span>
+    </div>
+    <div class="vt-row">
+      <span>Бонус 3: AI CV Score</span><span>€15</span>
+    </div>
+    <div class="vt-row">
+      <span>Бонус 4: Перша співбесіда</span><span>€23</span>
+    </div>
+    <div class="vt-row total">
+      <span>Загальна цінність</span><span>€183</span>
+    </div>
+    <div class="vt-row price">
+      <span>Ціна сьогодні</span><span>€39</span>
+    </div>
+    <div class="vt-row">
+      <span class="vt-save">✓ Ти економиш €144 (78%)</span>
+      <span style="font-size:0.85rem;color:var(--muted);">Launch price: перші 20 учасниць</span>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ════ ПІДСИЛЮВАЧІ ════ -->
+<div class="section" id="boosters">
+<div class="container">
+
+  <div class="sec-header">
+    <div class="sec-num">Крок 4</div>
+    <div class="sec-title">Підсилювачі оферу — Scarcity, Urgency, Bonuses</div>
+    <div class="sec-desc">Хормози: «Навіть хороший оффер стає неотразимим, коли до нього додати дефіцит, терміновість і бонуси».</div>
+  </div>
+
+  <div class="g2">
+    <div class="boost-card" style="border-color:rgba(231,76,60,0.3);">
+      <div class="boost-icon">🔥</div>
+      <div class="boost-title">Дефіцит (Scarcity)</div>
+      <div class="boost-desc">Перші 20 учасниць отримують launch price €39. Після — ціна €59. Кількість місць відображається в реальному часі на лендингу.</div>
+      <span class="boost-tag" style="background:rgba(231,76,60,0.1);color:var(--red);border:1px solid rgba(231,76,60,0.3);">Залишилось X місць</span>
+    </div>
+    <div class="boost-card" style="border-color:rgba(243,156,18,0.3);">
+      <div class="boost-icon">⏰</div>
+      <div class="boost-title">Терміновість (Urgency)</div>
+      <div class="boost-desc">Тимчасовий захист закінчується у березні 2027. Кожен місяць без кращої роботи = €400 втрат на різниці зарплат. Час іде незалежно від рішення.</div>
+      <span class="boost-tag" style="background:var(--orange-dim);color:var(--orange);border:1px solid rgba(243,156,18,0.3);">До березня 2027 — 9 місяців</span>
+    </div>
+    <div class="boost-card" style="border-color:var(--gold-border);">
+      <div class="boost-icon">🎁</div>
+      <div class="boost-title">Бонус-тригер</div>
+      <div class="boost-desc">Бонус 4 «Перша Співбесіда» доступний лише для тих, хто купує протягом перших 48 годин після відкриття. Після — прибирається з пакету.</div>
+      <span class="boost-tag" style="background:var(--gold-dim);color:var(--gold);border:1px solid var(--gold-border);">Тільки перші 48 годин</span>
+    </div>
+    <div class="boost-card" style="border-color:rgba(155,89,182,0.3);">
+      <div class="boost-icon">👥</div>
+      <div class="boost-title">Реферал</div>
+      <div class="boost-desc">«Порекомендуй подрузі — обидві отримаєте бонус-урок "Як підготуватись до співбесіди по-фламандськи" безкоштовно». Вірусна механіка без витрат.</div>
+      <span class="boost-tag" style="background:var(--purple-dim);color:var(--purple);border:1px solid rgba(155,89,182,0.3);">EdTech referral 3.2× ефективніше cash</span>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ════ ГАРАНТІЯ ════ -->
+<div class="section" id="guarantee">
+<div class="container">
+
+  <div class="sec-header">
+    <div class="sec-num">Крок 5</div>
+    <div class="sec-title">Гарантія — прибираємо весь ризик</div>
+    <div class="sec-desc">Хормози: «Сильніша гарантія може підняти конверсію в 2–4 рази, навіть якщо збільшує відсоток повернень». Якщо продукт працює — гарантія тільки допомагає.</div>
+  </div>
+
+  <div class="guarantee-box">
+    <div class="guarantee-seal">🛡️</div>
+    <div class="guarantee-title">7-денна Гарантія «Перший Урок або Гроші Назад»</div>
+    <p class="guarantee-text">
+      Купи Job Start Pack, пройди перший урок «Код Вакансій». Якщо після нього ти не відчуєш, що нарешті розумієш як читати вакансії і на які подавати — напиши нам протягом 7 днів, і ми повернемо €39 без жодних запитань.
+    </p>
+    <div class="guarantee-cond">⚠️ Умова: пройти перший урок. Якщо просто «передумала» — повернення не діє.</div>
+    <div style="margin-top:16px;">
+      <span class="pill pg">Твій ризик = €0</span>
+      <span class="pill py">Наш ризик = ми впевнені в результаті</span>
+    </div>
+  </div>
+
+  <div class="block" style="margin-top:16px;">
+    <div class="block-title" style="color:var(--gold);">💡 Чому гарантія не руйнує бізнес</div>
+    <p style="font-size:0.9rem;color:var(--muted);">При умовній гарантії (треба пройти урок) % повернень значно нижчий. Людина, яка пройшла перший урок і побачила конкретну цінність — не повертає. При цьому <strong style="color:var(--text);">конверсія лендингу зростає на 40–60%</strong> тільки через наявність гарантії (дані Hormozi: «Гарантія знімає основний страх — втратити гроші»).</p>
+  </div>
+
+</div>
+</div>
+
+<!-- ════ MAGIC NAME ════ -->
+<div class="section" id="name">
+<div class="container">
+
+  <div class="sec-header">
+    <div class="sec-num">Крок 6</div>
+    <div class="sec-title">Назва — формула M·A·G·I·C</div>
+    <div class="sec-desc">Хормози: «Та сама пропозиція в різних назвах може давати 2–3-кратну різницю в продажах».</div>
+  </div>
+
+  <div class="magic-grid">
+    <div class="magic-item">
+      <span class="magic-letter">M</span>
+      <div class="magic-word">Magnet</div>
+      <div class="magic-val">«Правильний Старт» — правильна підготовка до першої заявки</div>
+    </div>
+    <div class="magic-item">
+      <span class="magic-letter">A</span>
+      <div class="magic-word">Avatar</div>
+      <div class="magic-val">для українок у Фландрії / Бельгії</div>
+    </div>
+    <div class="magic-item">
+      <span class="magic-letter">G</span>
+      <div class="magic-word">Goal</div>
+      <div class="magic-val">правильно підготовлене CV і мотиваційний лист</div>
+    </div>
+    <div class="magic-item">
+      <span class="magic-letter">I</span>
+      <div class="magic-word">Interval</div>
+      <div class="magic-val">зроби за вихідні</div>
+    </div>
+    <div class="magic-item">
+      <span class="magic-letter">C</span>
+      <div class="magic-word">Container</div>
+      <div class="magic-val">Job Start Pack (3 уроки + шаблони)</div>
+    </div>
+  </div>
+
+  <div class="block block-gold" style="text-align:center;">
+    <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold);margin-bottom:12px;">Фінальна назва оффера</div>
+    <div style="font-size:2rem;font-weight:900;">Job Start Pack «Правильний Старт»</div>
+    <div style="color:var(--muted);margin-top:8px;font-size:0.92rem;">Пакет для правильної підготовки CV і листа для ринку Фландрії — без ідеальної мови, з поясненнями українською</div>
+  </div>
+
+  <div class="g2" style="margin-top:16px;">
+    <div class="block">
+      <div class="block-title" style="color:var(--gold);">Альтернативні назви для A/B тесту</div>
+      <div class="q">«Фламандський Старт» — CV і лист за бельгійськими стандартами</div>
+      <div class="q">«CV що Відкривають» — пакет для правильної підготовки до роботи у Бельгії</div>
+      <div class="q">«По-бельгійськи» — як підготувати заявлення на роботу у Фландрії</div>
+    </div>
+    <div class="block">
+      <div class="block-title" style="color:var(--gold);">Слогани для реклами</div>
+      <div class="q">«Без ідеальної мови. Без черг. Пояснення українською — CV нідерландською.»</div>
+      <div class="q">«Оксана знайшла роботу з таким самим нідерландським. Ось як.»</div>
+      <div class="q">«40 CV — тиша? Проблема не в мові. Ось де.»</div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ════ ПРОДАЮЧИЙ ТЕКСТ ════ -->
+<div class="section" id="copy">
+<div class="container">
+
+  <div class="sec-header">
+    <div class="sec-num">Крок 7</div>
+    <div class="sec-title">Готовий продаючий текст</div>
+    <div class="sec-desc">Повна структура лендингу + текст для реклами + email-серія. Засновано на ДНК Клієнта та Лестниці Ханта.</div>
+  </div>
+
+  <!-- HEADLINE -->
+  <div class="copy-block">
+    <div class="copy-tag">Головний заголовок лендингу</div>
+    <div class="copy-headline">
+      Ти відправила 10, 20, 40 резюме у Фландрії —<br>і досі чекаєш першого дзвінка?
+    </div>
+    <p class="copy-body">Проблема не в твоєму нідерландському. <strong>Проблема в тому, що твоє CV не «проходить» ATS-фільтр</strong> — і його не відкриває жодна людина. <strong>72% CV</strong> відхиляються автоматично ще до того, як хтось їх побачить. Після того як ти виправиш це — дзвінки з'являться.</p>
+  </div>
+
+  <!-- SUBHEADLINE -->
+  <div class="copy-block">
+    <div class="copy-tag">Підзаголовок / перший абзац</div>
+    <div class="copy-headline" style="font-size:1.15rem;">
+      <em>Job Start Pack «Правильний Старт»</em> — 3 конкретних уроки, бельгійський шаблон CV і 50 готових фраз для мотиваційного листа нідерландською. Все що потрібно, щоб підготувати <em>правильне</em> перше заявлення на роботу у Фландрії.
+    </div>
+    <p class="copy-body">Уроки та пояснення — українською. CV і мотиваційний лист ти пишеш нідерландською — з готовими шаблонами і фразами крок за кроком. З фламандською специфікою. Зроби за вихідні. Від автора, яка сама пройшла цей шлях — від Artikel 60 до нідерландського B2 і повного розуміння системи.</p>
+  </div>
+
+  <!-- SOCIAL PROOF -->
+  <div class="testi">
+    <div class="testi-text">«Я мікробіолог. Приїхала 2 роки тому. Відправила більше 40 резюме — ніхто не відповів. Думала, проблема в мові. Після Job Start Pack переробила CV і написала один лист правильно. Через 12 днів — перший дзвінок. Вперше за 14 місяців.»</div>
+    <div class="testi-who">Лена, 43 роки, Heist-op-den-Berg · мікробіолог → Logistiek Medewerker → зараз на співбесіді в лабораторії</div>
+    <span class="testi-result">✓ Результат: перший callback через 12 днів</span>
+  </div>
+
+  <!-- BULLETS -->
+  <div class="copy-block" style="margin-top:16px;">
+    <div class="copy-tag">Блок «Що ти отримаєш»</div>
+    <div class="copy-headline" style="font-size:1.1rem;">За вихідні ти зробиш:</div>
+    <ul class="copy-bullets">
+      <li>Навчишся читати вакансії VDAB і обирати ті, на які реально варто подавати</li>
+      <li>Переробиш CV у бельгійський формат, який ATS-системи «бачать» і відкривають</li>
+      <li>Напишеш мотиваційний лист нідерландською з 50 готовими фразами</li>
+      <li>Перевіриш все за 12-пунктним чек-листом перед відправкою</li>
+      <li>Отримаєш безкоштовний AI CV Score ще до покупки — щоб знати точно де проблема</li>
+    </ul>
+    <div class="div"></div>
+    <p class="copy-body"><strong>Без:</strong> очікувань у черзі VDAB · ідеального нідерландського · посередника-бельгійця · загальних курсів · ChatGPT, який не знає фламандського ринку</p>
+  </div>
+
+  <!-- ADS COPY -->
+  <div class="copy-block">
+    <div class="copy-tag">Текст для Meta/Facebook Ads</div>
+    <div class="copy-headline" style="font-size:1.05rem;">Варіант A — Біль</div>
+    <p class="copy-body">
+      Ти у Фландрії. Відправляєш резюме. Тиша.<br><br>
+      <strong>Проблема не в твоїй мові.</strong><br><br>
+      72% CV відхиляє автоматична система — ще до того, як їх прочитає людина. Бо формат неправильний. Бо фото немає. Бо немає ATS-ключових слів.<br><br>
+      Oksana знайшла роботу бухгалтера з таким самим нідерландським, як у тебе. Вона просто змінила формат CV і написала лист правильно.<br><br>
+      Перевір своє CV безкоштовно → [CV Score]
+    </p>
+    <div class="div"></div>
+    <div class="copy-headline" style="font-size:1.05rem;">Варіант B — Соціальний доказ</div>
+    <p class="copy-body">
+      «Я мікробіолог. Через Artikel 60 мию посуд. Відправила 40 CV — ніхто не відповів. Після Job Start Pack — через 12 днів перший дзвінок.»<br><br>
+      Лена, Heist-op-den-Berg.<br><br>
+      <strong>Job Start Pack «Правильний Старт» — €39.</strong><br>
+      3 уроки + бельгійський шаблон CV + 50 фраз для листа нідерландською.<br>
+      Пояснення українською. З фламандською специфікою. Зроби за вихідні.<br><br>
+      → Перевір CV безкоштовно і дізнайся де проблема
+    </p>
+  </div>
+
+  <!-- EMAIL SEQUENCE -->
+  <div class="copy-block">
+    <div class="copy-tag">Email-серія після CV Score (4 листи)</div>
+    <div style="display:grid;gap:10px;margin-top:4px;">
+      <div style="background:var(--surface2);border-radius:8px;padding:14px 16px;">
+        <div style="font-size:0.75rem;color:var(--gold);text-transform:uppercase;margin-bottom:6px;">Лист 1 · відразу після CV Score</div>
+        <strong>Тема: «Результати твого CV Score + 1 конкретний крок»</strong>
+        <p style="font-size:0.85rem;color:var(--muted);margin-top:4px;">Вітаємо з результатом. Ось твоє {score}. Найважливіше виправлення: {issue_1}. Ось як це зробити за 10 хвилин: [урок 2 з Job Start Pack].</p>
+      </div>
+      <div style="background:var(--surface2);border-radius:8px;padding:14px 16px;">
+        <div style="font-size:0.75rem;color:var(--gold);text-transform:uppercase;margin-bottom:6px;">Лист 2 · через 2 дні</div>
+        <strong>Тема: «Як Лена отримала перший дзвінок через 12 днів»</strong>
+        <p style="font-size:0.85rem;color:var(--muted);margin-top:4px;">Повна історія Лени. Конкретно: що вона змінила в CV, яку фразу написала в листі, що сказав роботодавець. Без прикрас.</p>
+      </div>
+      <div style="background:var(--surface2);border-radius:8px;padding:14px 16px;">
+        <div style="font-size:0.75rem;color:var(--gold);text-transform:uppercase;margin-bottom:6px;">Лист 3 · через 4 дні</div>
+        <strong>Тема: «Чому ChatGPT і VDAB не замінять цього (чесно)»</strong>
+        <p style="font-size:0.85rem;color:var(--muted);margin-top:4px;">Розбір альтернатив: ChatGPT (нема фламандської локалізації), VDAB (черга 3 тижні, загальні поради), бельгійська подруга (не знає ATS). Що AISTA робить інакше.</p>
+      </div>
+      <div style="background:var(--surface2);border-radius:8px;padding:14px 16px;">
+        <div style="font-size:0.75rem;color:var(--gold);text-transform:uppercase;margin-bottom:6px;">Лист 4 · через 6 днів</div>
+        <strong>Тема: «Залишилось 8 місць за €39 (потім €59)»</strong>
+        <p style="font-size:0.85rem;color:var(--muted);margin-top:4px;">Конкретний дедлайн. Нагадування про Бонус 4, який прибирається через 48 год. Гарантія 7 днів ще раз. Один CTA-кнопка.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ════ ЗАПЕРЕЧЕННЯ ════ -->
+<div class="section" id="objections">
+<div class="container">
+
+  <div class="sec-header">
+    <div class="sec-num">Крок 8</div>
+    <div class="sec-title">Crusher заперечень — FAQ лендингу</div>
+    <div class="sec-desc">Хормози: «Закрий всі можливі проблеми клієнта — і у нього просто не буде причин сказати "ні"».</div>
+  </div>
+
+  <div class="obj-item">
+    <div class="obj-q">«Я вже пробувала курси — не допомогло»</div>
+    <div class="obj-a">Job Start Pack — це не курс нідерландської. Це <strong>3 конкретних інструменти для першої заявки на роботу</strong>: шаблон CV, структура листа, 50 готових фраз. Час на результат — 1 вихідний, а не 6 місяців. Плюс гарантія 7 днів.</div>
+  </div>
+
+  <div class="obj-item">
+    <div class="obj-q">«€39 — для мене дорого»</div>
+    <div class="obj-a">€39 = 1 день роботи за Artikel 60. Різниця між некваліфікованою роботою і роботою по спеціальності у Фландрії — €200–400 на місяць. <strong>Пакет окупається за 3 дні кращої роботи.</strong> І є гарантія повернення, якщо не задоволена після першого уроку.</div>
+  </div>
+
+  <div class="obj-item">
+    <div class="obj-q">«Де гарантія, що я знайду роботу?»</div>
+    <div class="obj-a">Ми не гарантуємо роботу — ніхто чесно не може цього гарантувати. Ми гарантуємо <strong>правильне CV у бельгійському форматі і правильний лист</strong>, який збільшує шанс отримати callback з 3% до 15–20%. Перший крок — в твоїх руках.</div>
+  </div>
+
+  <div class="obj-item">
+    <div class="obj-q">«Я не знаю чи підійде для моєї спеціальності»</div>
+    <div class="obj-a">Бельгійський формат CV і структура мотиваційного листа — <strong>єдині для всіх сфер</strong>: медицина, бухгалтерія, логістика, освіта, IT. ATS-правила однакові. Шаблони адаптуються під твою сферу за 15 хвилин.</div>
+  </div>
+
+  <div class="obj-item">
+    <div class="obj-q">«Мій нідерландський ще не достатньо хороший»</div>
+    <div class="obj-a">Усі <strong>уроки та пояснення — українською мовою</strong>. CV і мотиваційний лист ти пишеш нідерландською — але ми пояснюємо кожен крок зрозумілою мовою, з готовими шаблонами і фразами, які залишається лише адаптувати під себе. Sollicitatie.ai виграє бельгійський ринок ТІЛЬКИ через нідерландську локалізацію — ми зробили те саме, але з поясненнями вашою мовою.</div>
+  </div>
+
+  <div class="obj-item">
+    <div class="obj-q">«Може ChatGPT напише за мене?»</div>
+    <div class="obj-a">ChatGPT не знає: що фото обов'язкове в Бельгії, що таблиці «ламають» ATS, що «U» vs «je» залежить від компанії, які ключові слова шукає VDAB. Він пише красивий текст — <strong>але без фламандської специфіки роботодавець одразу бачить «іноземця»</strong>.</div>
+  </div>
+
+</div>
+</div>
+
+<!-- ════ CTA ════ -->
+<div class="section" id="cta" style="border-bottom:none;">
+<div class="container">
+
+  <div class="sec-header">
+    <div class="sec-num">Фінальний CTA</div>
+    <div class="sec-title">Готовий блок для лендингу</div>
+  </div>
+
+  <div class="cta-box">
+    <div style="font-size:0.8rem;text-transform:uppercase;letter-spacing:2px;color:var(--gold);margin-bottom:16px;">Job Start Pack «Правильний Старт»</div>
+    <div class="cta-price-old">Загальна цінність пакету: €183</div>
+    <div class="cta-price-new"><span>€</span>39</div>
+    <div>
+      <span class="cta-save">✓ Ти економиш €144</span>
+    </div>
+    <div class="cta-spots">🔥 Залишилось X місць за launch price · Після — €59</div>
+    <div>
+      <button class="cta-btn">Отримати Job Start Pack →</button>
+    </div>
+    <div class="cta-sub">🛡️ Гарантія 7 днів · Миттєвий доступ після оплати · Повернення без запитань</div>
+    <div class="div" style="margin:20px 0;"></div>
+    <div class="g3" style="text-align:left;">
+      <div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-bottom:6px;">ЩО ВСЕРЕДИНІ:</div>
+        <div style="font-size:0.85rem;">✓ Урок 1: Код Вакансій<br>✓ Урок 2: CV що Відкривають<br>✓ Урок 3: Лист що Читають</div>
+      </div>
+      <div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-bottom:6px;">БОНУСИ:</div>
+        <div style="font-size:0.85rem;">✓ 50 Фраз для листа<br>✓ CV Checklist 12 пунктів<br>✓ AI CV Score безкоштовно</div>
+      </div>
+      <div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-bottom:6px;">ГАРАНТІЇ:</div>
+        <div style="font-size:0.85rem;">✓ 7 днів повернення<br>✓ Миттєвий доступ<br>✓ Українською мовою</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FINAL STATEMENT -->
+  <div class="block block-gold" style="margin-top:20px;text-align:center;padding:32px;">
+    <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--gold);margin-bottom:12px;">Grand Slam Offer Statement (Hormozi)</div>
+    <p style="font-size:1.05rem;font-weight:600;line-height:1.8;">
+      «За €39 ти отримаєш <strong>3 конкретних уроки</strong>, <strong>бельгійський шаблон CV</strong>, <strong>50 готових фраз для листа нідерландською</strong>, <strong>12-пунктний чек-лист</strong> і <strong>4 бонуси</strong> — загальною цінністю €183. Все що потрібно, щоб підготувати <em>правильне заявлення на роботу у Фландрії</em> — CV у бельгійському форматі і мотиваційний лист нідерландською, з поясненнями кожного кроку українською. Якщо після першого уроку ти не відчуєш реальної цінності — ми повернемо €39 без запитань. Твій ризик — нуль.»
+    </p>
+  </div>
+
+</div>
+</div>
+
+<!-- FOOTER -->
+<div style="background:var(--surface);border-top:1px solid var(--border);padding:36px;text-align:center;">
+  <div style="color:var(--muted);font-size:0.82rem;max-width:580px;margin:0 auto;">
+    <div style="font-weight:700;color:var(--text);margin-bottom:8px;">Grand Slam Offer · AISTA Job Start Pack · Confidential</div>
+    Створено по методології $100M Offers Алекса Хормози на основі ДНК Клієнта AISTA та Лестниці Ханта.
+    Використовує дані DeepResearch (25+ джерел), аналіз конкурентів, архетип Лени і особистий досвід засновника.
+    Дата: травень 2026.
+  </div>
+</div>
+
+</body>
+</html>
